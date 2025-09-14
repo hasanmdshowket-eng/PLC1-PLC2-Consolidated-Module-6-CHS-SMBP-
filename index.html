@@ -1,0 +1,102 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>PLC2 — Implementing Quality Standards (CHS) [Dark Metallic]</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root{
+    --bg:#0b0f14; --panel:#0f1724; --ink:#e6e6e6; --muted:#a3b0bf; --stroke:#2a3647;
+    --cyan:#00c6ff; --amber:#f59e0b; --violet:#a78bfa; --green:#22c55e;
+  }
+  html,body{margin:0;background:
+    radial-gradient(1200px 700px at 80% -10%, rgba(0,198,255,.18), transparent 60%),
+    radial-gradient(900px 600px at -10% 110%, rgba(167,139,250,.18), transparent 55%),
+    linear-gradient(135deg, #0b0f14, #0d131b 35%, #0e141c);
+    color:var(--ink); font-family:"Times New Roman", Times, Georgia, serif; letter-spacing:.1px}
+  .wrap{max-width:1080px;margin:26px auto;padding:18px}
+  .hero{border-radius:18px;padding:22px;background:
+    linear-gradient(160deg, rgba(255,255,255,.06), rgba(255,255,255,0) 35%),
+    linear-gradient(120deg, #202b39 0%, #0f1724 45%, #1a2130 100%);
+    border:1px solid var(--stroke); box-shadow:0 10px 30px rgba(0,198,255,.22)}
+  .hero h1{margin:0 0 6px 0; font-size:30px}
+  .hero p{margin:0;color:var(--muted);font-size:14px}
+  .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px;margin-top:16px}
+  .card{grid-column:span 6;background:
+    linear-gradient(160deg, rgba(255,255,255,.04), rgba(255,255,255,0) 40%),
+    linear-gradient(180deg, #0f1724, #0c1220);
+    border:1px solid var(--stroke); border-radius:16px; padding:16px 18px; box-shadow:0 8px 18px rgba(0,0,0,.35)}
+  .card h3{margin:0 0 8px 0}
+  ul{margin:8px 0 0 18px}
+  .kpis{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px}
+  .kpi{flex:1;min-width:150px;padding:10px;border-radius:14px;background:linear-gradient(180deg,#0c1a14,#0a1510);border:1px solid #1b3b2b;color:#d6f5e3}
+  .kpi b{display:block;font-size:22px;color:#9af2b8}
+  .strip{grid-column:span 12;background:
+    linear-gradient(160deg, rgba(255,255,255,.04), rgba(255,255,255,0) 40%),
+    linear-gradient(90deg, #1d1323, #0f1724 60%, #0b1a1c);
+    border:1px dashed #3a2d45; border-radius:14px; padding:14px 18px}
+  .footer{color:var(--muted);font-size:12px;margin-top:14px;text-align:center}
+  @media (max-width:920px){.card{grid-column:span 12}}
+  .badge{display:inline-block;padding:5px 10px;border-radius:999px;font-weight:bold;font-size:12px;margin:0 8px 8px 0;color:#071018;background:linear-gradient(145deg,#64d8ff,#b5f3ff);border:1px solid #8fe8ff}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <h1>PLC2 — Implementing Quality Standards (CHS)</h1>
+      <p>Homeroom A4 + Breakout A5.1 • PDCA overview + teacher carry‑out + evidence prompts</p>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h3>School Process (PDCA)</h3>
+        <ul>
+          <li><b>Plan:</b> annual handbook; outcomes; program roadmaps; Active Learning + Classroom.</li>
+          <li><b>Do:</b> classroom delivery; clubs/service; operational supports.</li>
+          <li><b>Check:</b> authentic assessment; dashboards; O‑NET calibration.</li>
+          <li><b>Act:</b> remedial; curriculum revision; PLC feedback loops.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Teacher Carry‑Out (Classroom)</h3>
+        <ul>
+          <li>≥3 active routines/week + 1 formative check tied to outcomes.</li>
+          <li>Bilingual science‑talk project (4 weeks) — recorded for moderation.</li>
+          <li>Artifacts: rubric scores, vocab logs, portfolios, Q&A transcripts.</li>
+        </ul>
+        <div class="kpis">
+          <div class="kpi"><b>40%</b> Accuracy</div>
+          <div class="kpi"><b>30%</b> Language</div>
+          <div class="kpi"><b>20%</b> Presentation</div>
+          <div class="kpi"><b>10%</b> Q&A</div>
+        </div>
+      </div>
+      <div class="card">
+        <h3>What to Present (A5.1)</h3>
+        <ul>
+          <li>State PDCA in one sentence; name two context levers.</li>
+          <li>Show one dashboard metric + one classroom artifact.</li>
+          <li>Name an ACT step and early impact.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Reflection Prompts</h3>
+        <ul>
+          <li>Which group? Which evidence? Target & timeframe? Owner?</li>
+          <li>What will you adopt (rubric/template)? When will you share results?</li>
+        </ul>
+      </div>
+      <div class="strip">
+        <h3>60–90 sec Scripts</h3>
+        <ol>
+          <li><b>A4 (90s):</b> Context → PDCA → classroom routines → portal & invite.</li>
+          <li><b>A5.1 (60s):</b> PDCA in 1 line → metric + artifact → ACT step.</li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="footer">© CHS SMBP • MD Showket Hasan • Module 6 — Educational QA • Print or present in-browser</div>
+  </div>
+</body>
+</html>
